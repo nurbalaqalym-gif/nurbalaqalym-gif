@@ -42,13 +42,6 @@
 - REST API and JSON parsing.
 - [Live Demo](https://nurbalaqalym-gif.github.io/t48/) | [Source Code](https://github.com/nurbalaqalym-gif/t48)
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nurbalaqalym-gif&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nurbalaqalym-gif&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
 ### 🌍 Languages
 
 - Kazakh — Native
